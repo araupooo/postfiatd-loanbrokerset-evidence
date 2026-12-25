@@ -1,0 +1,259 @@
+{
+  "cases": [
+    {
+      "case": "tx_format_type74_delegatable_required_vault",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "feature_lending_deps_off_disabled",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_universal_only_no_specific_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_data_at_max_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_data_over_max_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_data_empty_or_absent_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mgmt_fee_at_max_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_mgmt_fee_over_max_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_min_over_max_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_liq_over_max_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_rates_at_max_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_debt_max_negative_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_debt_max_at_cap_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_debt_max_over_cap_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_modify_fixed_mgmt_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_modify_fixed_cover_min_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_modify_fixed_cover_liq_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_modify_zero_broker_id_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_modify_data_and_debt_max_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_zero_vault_id_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_min_only_nonzero_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_liq_only_nonzero_invalid",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_both_zero_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_cover_both_nonzero_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_order_ranges_before_modify_fixed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_missing_vault_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_not_vault_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_missing_broker_no_entry",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_vault_mismatch_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_not_broker_owner_no_permission",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_debt_max_below_total_limit",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_debt_max_equal_total_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_debt_max_zero_unlimited_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_create_can_add_holding_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_create_vault_frozen_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_create_checks_skipped_on_modify",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_precision_loss_value_field",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_owner_before_broker_checks",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_create_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_modify_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_modify_missing_broker_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_modify_missing_vault_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_modify_data_and_debt_max_only",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_modify_absent_fields_unchanged",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_missing_vault_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_missing_owner_bad_ledger",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_dir_link_failures_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_insufficient_reserve",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_pseudo_and_holding_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_create_init_fields_and_defaults",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "d91c5d5a50edf7eecfe74a28565f40322cf393afb080440b2802a15d5158a8ef",
+  "overall_pass": true,
+  "passed": 50,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 50
+}
